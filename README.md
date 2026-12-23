@@ -22,7 +22,7 @@ Full case studies are on my [portfolio](https://valen1022.github.io/projects.htm
 | Project | What it looks at | Files |
 | --- | --- | --- |
 | **Coffee Shop Sales** | Revenue by month, top products and busiest hours across store locations. | [Workbook](Excel/coffee_shop_V's_analysis.xlsx) · [Dataset](Excel/coffee_shop_dataset.xlsx) |
-| **Bike Sales** | Who buys a bike: income, age group and commute distance. | [Workbook](Excel/bike_sales_V's_analysis.xlsx) · [Dataset](Excel/bike_sales_dataset.xlsx) |
+| **Bike Sales** (guided project) | Who buys a bike: income, age group and commute distance. | [Workbook](Excel/bike_sales_V's_analysis.xlsx) · [Dataset](Excel/bike_sales_dataset.xlsx) |
 | **Spotify Streaming History** | Listening habits from 2013 to 2024 (Maven Analytics). | [Workbook on OneDrive](https://1drv.ms/x/c/FA054FD4ED06EA27/EeocReT-MQhEuQYjvrtXva0BGfXvY3gSH0XJhWCBfb2_9w?e=PNsuHO) · [Data](Excel/spotify_history.csv) · [Write-up](https://valenezekiel.medium.com/how-i-do-basic-data-analysis-in-microsoft-excel-detailed-step-by-step-23521669c547) |
 
 ## Power BI
