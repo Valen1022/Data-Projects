@@ -1,44 +1,46 @@
-<h1 align="center">Hi 👋, I'm Valen Ezekiel Oscar</h1>
-<h3 align="center">A passionate data analyst from Jakarta, Indonesia</h3>
+# Data Projects
 
-- 🌱 I’m currently learning **Data Analytics**
+Data analysis work in SQL, Python, Excel and Power BI by Valen Ezekiel Oscar.
+Full case studies are on my [portfolio](https://valen1022.github.io/projects.html).
 
-- 📝 I regularly write articles on [valenezekiel.medium.com](valenezekiel.medium.com)
+## Python
 
-- 📫 How to reach me **valenezekieloscar10@gmail.com**
+| Project | What it looks at | Files |
+| --- | --- | --- |
+| **CRM Sales Opportunities** | Where deals are won or lost across 8,800 sales opportunities of a fictitious company (Maven Analytics). 63% of closed deals were won. | [Notebook](Project%20Codes/Python/V's_CRM%20Sales%20Opportunities/crm_sales_opportunities.ipynb) · [Write-up](https://valenezekiel.medium.com/process-thoughts-2-how-i-do-data-analysis-using-python-40c8ae2baea9) |
+| **Belitung Meteorology Data** | Seasonal trends in daily BMKG weather data for Belitung City, 2010-2024. Big Data course project, written in Indonesian. | [Notebook](Project%20Codes/Python/V's_Big_Data_Final_Project.ipynb) · [Raw data](Project%20Codes/Python/Data%20Mentah_Belitung.xlsx) |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/valen ezekiel oscar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="valen ezekiel oscar" height="30" width="40" /></a>
-<a href="https://instagram.com/valenezekiel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="valenezekiel" height="30" width="40" /></a>
-<a href="https://medium.com/@valenezekiel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@valenezekiel" height="30" width="40" /></a>
-</p>
+## SQL (MySQL)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <!-- MySQL -->
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> 
+| Project | What it looks at | Files |
+| --- | --- | --- |
+| **Restaurant Orders** | Best and worst selling menu items, price by category and the highest spending orders. | [Analysis](Project%20Codes/SQL/restaurant_db_V's_analysis.sql) · [Database setup](Project%20Codes/SQL/restaurant_create_db.sql) |
+| **Global Company Layoffs** (guided project) | Data cleaning and exploration of layoffs from 2020 to 2023. January 2023 was the worst month, with 84,714 people laid off. Follows [Alex The Analyst's](https://www.youtube.com/watch?v=OT1RErkfLNQ) course. | [Script](Project%20Codes/SQL/layoffs_V's_exploratory%20data%20analysis.sql) · [Data](Project%20Codes/SQL/layoffs.csv) |
 
-  <!-- Python -->
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
+## Excel
 
-  <!-- Excel -->
-  <a href="https://www.microsoft.com/en/microsoft-365/excel" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/microsoft-excel-2013.svg" alt="excel" width="40" height="40"/> 
-  </a> 
-  
-  <!-- Tableau -->
-  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="tableau" width="40" height="40"/> 
-  </a> 
+| Project | What it looks at | Files |
+| --- | --- | --- |
+| **Coffee Shop Sales** | Revenue by month, top products and busiest hours across store locations. | [Workbook](Excel/coffee_shop_V's_analysis.xlsx) · [Dataset](Excel/coffee_shop_dataset.xlsx) |
+| **Bike Sales** | Who buys a bike: income, age group and commute distance. | [Workbook](Excel/bike_sales_V's_analysis.xlsx) · [Dataset](Excel/bike_sales_dataset.xlsx) |
+| **Spotify Streaming History** | Listening habits from 2013 to 2024 (Maven Analytics). | [Workbook on OneDrive](https://1drv.ms/x/c/FA054FD4ED06EA27/EeocReT-MQhEuQYjvrtXva0BGfXvY3gSH0XJhWCBfb2_9w?e=PNsuHO) · [Data](Excel/spotify_history.csv) · [Write-up](https://valenezekiel.medium.com/how-i-do-basic-data-analysis-in-microsoft-excel-detailed-step-by-step-23521669c547) |
 
-  <!-- Power BI -->
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/power-bi.svg" alt="powerbi" width="40" height="40"/> 
-  </a> 
+## Power BI
 
-</p>
+| Project | What it looks at | Files |
+| --- | --- | --- |
+| **Data Professional Job Survey** | Job satisfaction by role, from 630 survey responses. | [Dashboard (PBIX)](Visuals/Power%20BI%20and%20Tableau%20Projects/professional_survey_breakdown_V's_project.pbix) · [PDF](Visuals/Power%20BI%20and%20Tableau%20Projects/professional_survey_breakdown_V's_project.pdf) |
+
+## Dashboard previews
+
+### Coffee Shop Sales (filtered to Lower Manhattan)
+
+![Coffee shop dashboard](Visuals/coffeeshop_dashboard.png)
+
+### Bike Sales
+
+![Bike sales dashboard](Visuals/bike_sales_dashboard.png)
+
+### Spotify Streaming History
+
+![Spotify dashboard](Visuals/spotify_dashboard.png)
